@@ -1,0 +1,2450 @@
+{
+  "fonts": [
+    {
+      "name": "QCF4_tajweed_001.ttf",
+      "size": 81796
+    },
+    {
+      "name": "QCF4_tajweed_002.ttf",
+      "size": 95072
+    },
+    {
+      "name": "QCF4_tajweed_003.ttf",
+      "size": 301868
+    },
+    {
+      "name": "QCF4_tajweed_004.ttf",
+      "size": 304264
+    },
+    {
+      "name": "QCF4_tajweed_005.ttf",
+      "size": 255184
+    },
+    {
+      "name": "QCF4_tajweed_006.ttf",
+      "size": 281276
+    },
+    {
+      "name": "QCF4_tajweed_007.ttf",
+      "size": 328112
+    },
+    {
+      "name": "QCF4_tajweed_008.ttf",
+      "size": 277932
+    },
+    {
+      "name": "QCF4_tajweed_009.ttf",
+      "size": 279080
+    },
+    {
+      "name": "QCF4_tajweed_010.ttf",
+      "size": 295052
+    },
+    {
+      "name": "QCF4_tajweed_011.ttf",
+      "size": 285004
+    },
+    {
+      "name": "QCF4_tajweed_012.ttf",
+      "size": 255312
+    },
+    {
+      "name": "QCF4_tajweed_013.ttf",
+      "size": 275668
+    },
+    {
+      "name": "QCF4_tajweed_014.ttf",
+      "size": 255212
+    },
+    {
+      "name": "QCF4_tajweed_015.ttf",
+      "size": 263724
+    },
+    {
+      "name": "QCF4_tajweed_016.ttf",
+      "size": 241952
+    },
+    {
+      "name": "QCF4_tajweed_017.ttf",
+      "size": 254836
+    },
+    {
+      "name": "QCF4_tajweed_018.ttf",
+      "size": 276732
+    },
+    {
+      "name": "QCF4_tajweed_019.ttf",
+      "size": 302748
+    },
+    {
+      "name": "QCF4_tajweed_020.ttf",
+      "size": 276448
+    },
+    {
+      "name": "QCF4_tajweed_021.ttf",
+      "size": 266400
+    },
+    {
+      "name": "QCF4_tajweed_022.ttf",
+      "size": 272168
+    },
+    {
+      "name": "QCF4_tajweed_023.ttf",
+      "size": 276340
+    },
+    {
+      "name": "QCF4_tajweed_024.ttf",
+      "size": 301516
+    },
+    {
+      "name": "QCF4_tajweed_025.ttf",
+      "size": 287764
+    },
+    {
+      "name": "QCF4_tajweed_026.ttf",
+      "size": 269340
+    },
+    {
+      "name": "QCF4_tajweed_027.ttf",
+      "size": 298868
+    },
+    {
+      "name": "QCF4_tajweed_028.ttf",
+      "size": 246908
+    },
+    {
+      "name": "QCF4_tajweed_029.ttf",
+      "size": 273536
+    },
+    {
+      "name": "QCF4_tajweed_030.ttf",
+      "size": 341360
+    },
+    {
+      "name": "QCF4_tajweed_031.ttf",
+      "size": 245908
+    },
+    {
+      "name": "QCF4_tajweed_032.ttf",
+      "size": 270300
+    },
+    {
+      "name": "QCF4_tajweed_033.ttf",
+      "size": 302096
+    },
+    {
+      "name": "QCF4_tajweed_034.ttf",
+      "size": 267412
+    },
+    {
+      "name": "QCF4_tajweed_035.ttf",
+      "size": 298144
+    },
+    {
+      "name": "QCF4_tajweed_036.ttf",
+      "size": 314128
+    },
+    {
+      "name": "QCF4_tajweed_037.ttf",
+      "size": 304924
+    },
+    {
+      "name": "QCF4_tajweed_038.ttf",
+      "size": 290060
+    },
+    {
+      "name": "QCF4_tajweed_039.ttf",
+      "size": 262384
+    },
+    {
+      "name": "QCF4_tajweed_040.ttf",
+      "size": 235244
+    },
+    {
+      "name": "QCF4_tajweed_041.ttf",
+      "size": 237548
+    },
+    {
+      "name": "QCF4_tajweed_042.ttf",
+      "size": 291944
+    },
+    {
+      "name": "QCF4_tajweed_043.ttf",
+      "size": 260856
+    },
+    {
+      "name": "QCF4_tajweed_044.ttf",
+      "size": 283588
+    },
+    {
+      "name": "QCF4_tajweed_045.ttf",
+      "size": 276476
+    },
+    {
+      "name": "QCF4_tajweed_046.ttf",
+      "size": 236424
+    },
+    {
+      "name": "QCF4_tajweed_047.ttf",
+      "size": 284504
+    },
+    {
+      "name": "QCF4_tajweed_048.ttf",
+      "size": 248880
+    },
+    {
+      "name": "QCF4_tajweed_049.ttf",
+      "size": 263984
+    },
+    {
+      "name": "QCF4_tajweed_050.ttf",
+      "size": 280012
+    },
+    {
+      "name": "QCF4_tajweed_051.ttf",
+      "size": 273316
+    },
+    {
+      "name": "QCF4_tajweed_052.ttf",
+      "size": 275576
+    },
+    {
+      "name": "QCF4_tajweed_053.ttf",
+      "size": 284376
+    },
+    {
+      "name": "QCF4_tajweed_054.ttf",
+      "size": 297364
+    },
+    {
+      "name": "QCF4_tajweed_055.ttf",
+      "size": 285784
+    },
+    {
+      "name": "QCF4_tajweed_056.ttf",
+      "size": 274328
+    },
+    {
+      "name": "QCF4_tajweed_057.ttf",
+      "size": 276412
+    },
+    {
+      "name": "QCF4_tajweed_058.ttf",
+      "size": 293592
+    },
+    {
+      "name": "QCF4_tajweed_059.ttf",
+      "size": 276588
+    },
+    {
+      "name": "QCF4_tajweed_060.ttf",
+      "size": 267436
+    },
+    {
+      "name": "QCF4_tajweed_061.ttf",
+      "size": 275804
+    },
+    {
+      "name": "QCF4_tajweed_062.ttf",
+      "size": 294744
+    },
+    {
+      "name": "QCF4_tajweed_063.ttf",
+      "size": 281260
+    },
+    {
+      "name": "QCF4_tajweed_064.ttf",
+      "size": 271424
+    },
+    {
+      "name": "QCF4_tajweed_065.ttf",
+      "size": 262420
+    },
+    {
+      "name": "QCF4_tajweed_066.ttf",
+      "size": 278152
+    },
+    {
+      "name": "QCF4_tajweed_067.ttf",
+      "size": 263708
+    },
+    {
+      "name": "QCF4_tajweed_068.ttf",
+      "size": 271248
+    },
+    {
+      "name": "QCF4_tajweed_069.ttf",
+      "size": 218976
+    },
+    {
+      "name": "QCF4_tajweed_070.ttf",
+      "size": 277020
+    },
+    {
+      "name": "QCF4_tajweed_071.ttf",
+      "size": 265764
+    },
+    {
+      "name": "QCF4_tajweed_072.ttf",
+      "size": 277344
+    },
+    {
+      "name": "QCF4_tajweed_073.ttf",
+      "size": 290692
+    },
+    {
+      "name": "QCF4_tajweed_074.ttf",
+      "size": 254540
+    },
+    {
+      "name": "QCF4_tajweed_075.ttf",
+      "size": 264920
+    },
+    {
+      "name": "QCF4_tajweed_076.ttf",
+      "size": 247904
+    },
+    {
+      "name": "QCF4_tajweed_077.ttf",
+      "size": 281408
+    },
+    {
+      "name": "QCF4_tajweed_078.ttf",
+      "size": 269824
+    },
+    {
+      "name": "QCF4_tajweed_079.ttf",
+      "size": 215208
+    },
+    {
+      "name": "QCF4_tajweed_080.ttf",
+      "size": 242776
+    },
+    {
+      "name": "QCF4_tajweed_081.ttf",
+      "size": 216472
+    },
+    {
+      "name": "QCF4_tajweed_082.ttf",
+      "size": 232272
+    },
+    {
+      "name": "QCF4_tajweed_083.ttf",
+      "size": 232616
+    },
+    {
+      "name": "QCF4_tajweed_084.ttf",
+      "size": 258916
+    },
+    {
+      "name": "QCF4_tajweed_085.ttf",
+      "size": 268344
+    },
+    {
+      "name": "QCF4_tajweed_086.ttf",
+      "size": 275320
+    },
+    {
+      "name": "QCF4_tajweed_087.ttf",
+      "size": 308196
+    },
+    {
+      "name": "QCF4_tajweed_088.ttf",
+      "size": 247980
+    },
+    {
+      "name": "QCF4_tajweed_089.ttf",
+      "size": 276804
+    },
+    {
+      "name": "QCF4_tajweed_090.ttf",
+      "size": 311836
+    },
+    {
+      "name": "QCF4_tajweed_091.ttf",
+      "size": 275548
+    },
+    {
+      "name": "QCF4_tajweed_092.ttf",
+      "size": 276076
+    },
+    {
+      "name": "QCF4_tajweed_093.ttf",
+      "size": 228860
+    },
+    {
+      "name": "QCF4_tajweed_094.ttf",
+      "size": 318788
+    },
+    {
+      "name": "QCF4_tajweed_095.ttf",
+      "size": 250284
+    },
+    {
+      "name": "QCF4_tajweed_096.ttf",
+      "size": 258984
+    },
+    {
+      "name": "QCF4_tajweed_097.ttf",
+      "size": 263180
+    },
+    {
+      "name": "QCF4_tajweed_098.ttf",
+      "size": 249572
+    },
+    {
+      "name": "QCF4_tajweed_099.ttf",
+      "size": 258740
+    },
+    {
+      "name": "QCF4_tajweed_100.ttf",
+      "size": 287056
+    },
+    {
+      "name": "QCF4_tajweed_101.ttf",
+      "size": 271464
+    },
+    {
+      "name": "QCF4_tajweed_102.ttf",
+      "size": 282960
+    },
+    {
+      "name": "QCF4_tajweed_103.ttf",
+      "size": 291792
+    },
+    {
+      "name": "QCF4_tajweed_104.ttf",
+      "size": 269044
+    },
+    {
+      "name": "QCF4_tajweed_105.ttf",
+      "size": 267624
+    },
+    {
+      "name": "QCF4_tajweed_106.ttf",
+      "size": 246800
+    },
+    {
+      "name": "QCF4_tajweed_107.ttf",
+      "size": 285080
+    },
+    {
+      "name": "QCF4_tajweed_108.ttf",
+      "size": 256288
+    },
+    {
+      "name": "QCF4_tajweed_109.ttf",
+      "size": 244068
+    },
+    {
+      "name": "QCF4_tajweed_110.ttf",
+      "size": 221796
+    },
+    {
+      "name": "QCF4_tajweed_111.ttf",
+      "size": 266128
+    },
+    {
+      "name": "QCF4_tajweed_112.ttf",
+      "size": 271468
+    },
+    {
+      "name": "QCF4_tajweed_113.ttf",
+      "size": 251024
+    },
+    {
+      "name": "QCF4_tajweed_114.ttf",
+      "size": 251888
+    },
+    {
+      "name": "QCF4_tajweed_115.ttf",
+      "size": 260068
+    },
+    {
+      "name": "QCF4_tajweed_116.ttf",
+      "size": 275920
+    },
+    {
+      "name": "QCF4_tajweed_117.ttf",
+      "size": 339504
+    },
+    {
+      "name": "QCF4_tajweed_118.ttf",
+      "size": 315716
+    },
+    {
+      "name": "QCF4_tajweed_119.ttf",
+      "size": 278752
+    },
+    {
+      "name": "QCF4_tajweed_120.ttf",
+      "size": 301148
+    },
+    {
+      "name": "QCF4_tajweed_121.ttf",
+      "size": 230096
+    },
+    {
+      "name": "QCF4_tajweed_122.ttf",
+      "size": 291836
+    },
+    {
+      "name": "QCF4_tajweed_123.ttf",
+      "size": 268376
+    },
+    {
+      "name": "QCF4_tajweed_124.ttf",
+      "size": 283292
+    },
+    {
+      "name": "QCF4_tajweed_125.ttf",
+      "size": 275192
+    },
+    {
+      "name": "QCF4_tajweed_126.ttf",
+      "size": 250432
+    },
+    {
+      "name": "QCF4_tajweed_127.ttf",
+      "size": 299356
+    },
+    {
+      "name": "QCF4_tajweed_128.ttf",
+      "size": 254276
+    },
+    {
+      "name": "QCF4_tajweed_129.ttf",
+      "size": 276724
+    },
+    {
+      "name": "QCF4_tajweed_130.ttf",
+      "size": 317116
+    },
+    {
+      "name": "QCF4_tajweed_131.ttf",
+      "size": 295732
+    },
+    {
+      "name": "QCF4_tajweed_132.ttf",
+      "size": 297336
+    },
+    {
+      "name": "QCF4_tajweed_133.ttf",
+      "size": 281204
+    },
+    {
+      "name": "QCF4_tajweed_134.ttf",
+      "size": 262256
+    },
+    {
+      "name": "QCF4_tajweed_135.ttf",
+      "size": 305000
+    },
+    {
+      "name": "QCF4_tajweed_136.ttf",
+      "size": 259576
+    },
+    {
+      "name": "QCF4_tajweed_137.ttf",
+      "size": 271884
+    },
+    {
+      "name": "QCF4_tajweed_138.ttf",
+      "size": 280068
+    },
+    {
+      "name": "QCF4_tajweed_139.ttf",
+      "size": 288728
+    },
+    {
+      "name": "QCF4_tajweed_140.ttf",
+      "size": 306852
+    },
+    {
+      "name": "QCF4_tajweed_141.ttf",
+      "size": 291292
+    },
+    {
+      "name": "QCF4_tajweed_142.ttf",
+      "size": 270220
+    },
+    {
+      "name": "QCF4_tajweed_143.ttf",
+      "size": 274992
+    },
+    {
+      "name": "QCF4_tajweed_144.ttf",
+      "size": 268584
+    },
+    {
+      "name": "QCF4_tajweed_145.ttf",
+      "size": 238096
+    },
+    {
+      "name": "QCF4_tajweed_146.ttf",
+      "size": 263736
+    },
+    {
+      "name": "QCF4_tajweed_147.ttf",
+      "size": 261616
+    },
+    {
+      "name": "QCF4_tajweed_148.ttf",
+      "size": 264108
+    },
+    {
+      "name": "QCF4_tajweed_149.ttf",
+      "size": 281204
+    },
+    {
+      "name": "QCF4_tajweed_150.ttf",
+      "size": 294328
+    },
+    {
+      "name": "QCF4_tajweed_151.ttf",
+      "size": 263488
+    },
+    {
+      "name": "QCF4_tajweed_152.ttf",
+      "size": 305404
+    },
+    {
+      "name": "QCF4_tajweed_153.ttf",
+      "size": 287764
+    },
+    {
+      "name": "QCF4_tajweed_154.ttf",
+      "size": 301588
+    },
+    {
+      "name": "QCF4_tajweed_155.ttf",
+      "size": 289224
+    },
+    {
+      "name": "QCF4_tajweed_156.ttf",
+      "size": 301404
+    },
+    {
+      "name": "QCF4_tajweed_157.ttf",
+      "size": 291528
+    },
+    {
+      "name": "QCF4_tajweed_158.ttf",
+      "size": 291428
+    },
+    {
+      "name": "QCF4_tajweed_159.ttf",
+      "size": 263436
+    },
+    {
+      "name": "QCF4_tajweed_160.ttf",
+      "size": 257632
+    },
+    {
+      "name": "QCF4_tajweed_161.ttf",
+      "size": 245540
+    },
+    {
+      "name": "QCF4_tajweed_162.ttf",
+      "size": 290872
+    },
+    {
+      "name": "QCF4_tajweed_163.ttf",
+      "size": 265092
+    },
+    {
+      "name": "QCF4_tajweed_164.ttf",
+      "size": 298356
+    },
+    {
+      "name": "QCF4_tajweed_165.ttf",
+      "size": 284960
+    },
+    {
+      "name": "QCF4_tajweed_166.ttf",
+      "size": 271592
+    },
+    {
+      "name": "QCF4_tajweed_167.ttf",
+      "size": 263668
+    },
+    {
+      "name": "QCF4_tajweed_168.ttf",
+      "size": 267984
+    },
+    {
+      "name": "QCF4_tajweed_169.ttf",
+      "size": 286624
+    },
+    {
+      "name": "QCF4_tajweed_170.ttf",
+      "size": 258788
+    },
+    {
+      "name": "QCF4_tajweed_171.ttf",
+      "size": 228888
+    },
+    {
+      "name": "QCF4_tajweed_172.ttf",
+      "size": 289420
+    },
+    {
+      "name": "QCF4_tajweed_173.ttf",
+      "size": 282780
+    },
+    {
+      "name": "QCF4_tajweed_174.ttf",
+      "size": 298432
+    },
+    {
+      "name": "QCF4_tajweed_175.ttf",
+      "size": 275064
+    },
+    {
+      "name": "QCF4_tajweed_176.ttf",
+      "size": 296504
+    },
+    {
+      "name": "QCF4_tajweed_177.ttf",
+      "size": 245684
+    },
+    {
+      "name": "QCF4_tajweed_178.ttf",
+      "size": 282408
+    },
+    {
+      "name": "QCF4_tajweed_179.ttf",
+      "size": 275020
+    },
+    {
+      "name": "QCF4_tajweed_180.ttf",
+      "size": 280792
+    },
+    {
+      "name": "QCF4_tajweed_181.ttf",
+      "size": 257720
+    },
+    {
+      "name": "QCF4_tajweed_182.ttf",
+      "size": 260852
+    },
+    {
+      "name": "QCF4_tajweed_183.ttf",
+      "size": 259576
+    },
+    {
+      "name": "QCF4_tajweed_184.ttf",
+      "size": 275288
+    },
+    {
+      "name": "QCF4_tajweed_185.ttf",
+      "size": 280512
+    },
+    {
+      "name": "QCF4_tajweed_186.ttf",
+      "size": 286832
+    },
+    {
+      "name": "QCF4_tajweed_187.ttf",
+      "size": 274932
+    },
+    {
+      "name": "QCF4_tajweed_188.ttf",
+      "size": 257276
+    },
+    {
+      "name": "QCF4_tajweed_189.ttf",
+      "size": 268808
+    },
+    {
+      "name": "QCF4_tajweed_190.ttf",
+      "size": 256344
+    },
+    {
+      "name": "QCF4_tajweed_191.ttf",
+      "size": 237856
+    },
+    {
+      "name": "QCF4_tajweed_192.ttf",
+      "size": 236636
+    },
+    {
+      "name": "QCF4_tajweed_193.ttf",
+      "size": 230928
+    },
+    {
+      "name": "QCF4_tajweed_194.ttf",
+      "size": 247768
+    },
+    {
+      "name": "QCF4_tajweed_195.ttf",
+      "size": 235100
+    },
+    {
+      "name": "QCF4_tajweed_196.ttf",
+      "size": 251968
+    },
+    {
+      "name": "QCF4_tajweed_197.ttf",
+      "size": 253516
+    },
+    {
+      "name": "QCF4_tajweed_198.ttf",
+      "size": 259592
+    },
+    {
+      "name": "QCF4_tajweed_199.ttf",
+      "size": 254092
+    },
+    {
+      "name": "QCF4_tajweed_200.ttf",
+      "size": 287160
+    },
+    {
+      "name": "QCF4_tajweed_201.ttf",
+      "size": 241064
+    },
+    {
+      "name": "QCF4_tajweed_202.ttf",
+      "size": 250860
+    },
+    {
+      "name": "QCF4_tajweed_203.ttf",
+      "size": 264760
+    },
+    {
+      "name": "QCF4_tajweed_204.ttf",
+      "size": 250228
+    },
+    {
+      "name": "QCF4_tajweed_205.ttf",
+      "size": 233956
+    },
+    {
+      "name": "QCF4_tajweed_206.ttf",
+      "size": 248088
+    },
+    {
+      "name": "QCF4_tajweed_207.ttf",
+      "size": 241476
+    },
+    {
+      "name": "QCF4_tajweed_208.ttf",
+      "size": 256180
+    },
+    {
+      "name": "QCF4_tajweed_209.ttf",
+      "size": 273688
+    },
+    {
+      "name": "QCF4_tajweed_210.ttf",
+      "size": 249876
+    },
+    {
+      "name": "QCF4_tajweed_211.ttf",
+      "size": 299488
+    },
+    {
+      "name": "QCF4_tajweed_212.ttf",
+      "size": 306708
+    },
+    {
+      "name": "QCF4_tajweed_213.ttf",
+      "size": 312120
+    },
+    {
+      "name": "QCF4_tajweed_214.ttf",
+      "size": 293844
+    },
+    {
+      "name": "QCF4_tajweed_215.ttf",
+      "size": 291216
+    },
+    {
+      "name": "QCF4_tajweed_216.ttf",
+      "size": 265380
+    },
+    {
+      "name": "QCF4_tajweed_217.ttf",
+      "size": 290248
+    },
+    {
+      "name": "QCF4_tajweed_218.ttf",
+      "size": 284604
+    },
+    {
+      "name": "QCF4_tajweed_219.ttf",
+      "size": 269156
+    },
+    {
+      "name": "QCF4_tajweed_220.ttf",
+      "size": 266548
+    },
+    {
+      "name": "QCF4_tajweed_221.ttf",
+      "size": 246980
+    },
+    {
+      "name": "QCF4_tajweed_222.ttf",
+      "size": 258728
+    },
+    {
+      "name": "QCF4_tajweed_223.ttf",
+      "size": 267464
+    },
+    {
+      "name": "QCF4_tajweed_224.ttf",
+      "size": 267400
+    },
+    {
+      "name": "QCF4_tajweed_225.ttf",
+      "size": 276928
+    },
+    {
+      "name": "QCF4_tajweed_226.ttf",
+      "size": 271300
+    },
+    {
+      "name": "QCF4_tajweed_227.ttf",
+      "size": 270508
+    },
+    {
+      "name": "QCF4_tajweed_228.ttf",
+      "size": 313440
+    },
+    {
+      "name": "QCF4_tajweed_229.ttf",
+      "size": 280172
+    },
+    {
+      "name": "QCF4_tajweed_230.ttf",
+      "size": 298564
+    },
+    {
+      "name": "QCF4_tajweed_231.ttf",
+      "size": 262944
+    },
+    {
+      "name": "QCF4_tajweed_232.ttf",
+      "size": 276512
+    },
+    {
+      "name": "QCF4_tajweed_233.ttf",
+      "size": 295588
+    },
+    {
+      "name": "QCF4_tajweed_234.ttf",
+      "size": 276236
+    },
+    {
+      "name": "QCF4_tajweed_235.ttf",
+      "size": 252600
+    },
+    {
+      "name": "QCF4_tajweed_236.ttf",
+      "size": 285696
+    },
+    {
+      "name": "QCF4_tajweed_237.ttf",
+      "size": 280568
+    },
+    {
+      "name": "QCF4_tajweed_238.ttf",
+      "size": 270452
+    },
+    {
+      "name": "QCF4_tajweed_239.ttf",
+      "size": 303972
+    },
+    {
+      "name": "QCF4_tajweed_240.ttf",
+      "size": 272004
+    },
+    {
+      "name": "QCF4_tajweed_241.ttf",
+      "size": 293620
+    },
+    {
+      "name": "QCF4_tajweed_242.ttf",
+      "size": 284784
+    },
+    {
+      "name": "QCF4_tajweed_243.ttf",
+      "size": 261636
+    },
+    {
+      "name": "QCF4_tajweed_244.ttf",
+      "size": 263328
+    },
+    {
+      "name": "QCF4_tajweed_245.ttf",
+      "size": 255232
+    },
+    {
+      "name": "QCF4_tajweed_246.ttf",
+      "size": 263132
+    },
+    {
+      "name": "QCF4_tajweed_247.ttf",
+      "size": 267256
+    },
+    {
+      "name": "QCF4_tajweed_248.ttf",
+      "size": 256224
+    },
+    {
+      "name": "QCF4_tajweed_249.ttf",
+      "size": 257300
+    },
+    {
+      "name": "QCF4_tajweed_250.ttf",
+      "size": 266776
+    },
+    {
+      "name": "QCF4_tajweed_251.ttf",
+      "size": 302120
+    },
+    {
+      "name": "QCF4_tajweed_252.ttf",
+      "size": 325112
+    },
+    {
+      "name": "QCF4_tajweed_253.ttf",
+      "size": 271364
+    },
+    {
+      "name": "QCF4_tajweed_254.ttf",
+      "size": 280164
+    },
+    {
+      "name": "QCF4_tajweed_255.ttf",
+      "size": 204216
+    },
+    {
+      "name": "QCF4_tajweed_256.ttf",
+      "size": 243532
+    },
+    {
+      "name": "QCF4_tajweed_257.ttf",
+      "size": 244524
+    },
+    {
+      "name": "QCF4_tajweed_258.ttf",
+      "size": 255420
+    },
+    {
+      "name": "QCF4_tajweed_259.ttf",
+      "size": 273788
+    },
+    {
+      "name": "QCF4_tajweed_260.ttf",
+      "size": 267688
+    },
+    {
+      "name": "QCF4_tajweed_261.ttf",
+      "size": 261636
+    },
+    {
+      "name": "QCF4_tajweed_262.ttf",
+      "size": 252500
+    },
+    {
+      "name": "QCF4_tajweed_263.ttf",
+      "size": 298908
+    },
+    {
+      "name": "QCF4_tajweed_264.ttf",
+      "size": 290836
+    },
+    {
+      "name": "QCF4_tajweed_265.ttf",
+      "size": 303416
+    },
+    {
+      "name": "QCF4_tajweed_266.ttf",
+      "size": 310492
+    },
+    {
+      "name": "QCF4_tajweed_267.ttf",
+      "size": 247376
+    },
+    {
+      "name": "QCF4_tajweed_268.ttf",
+      "size": 248460
+    },
+    {
+      "name": "QCF4_tajweed_269.ttf",
+      "size": 277680
+    },
+    {
+      "name": "QCF4_tajweed_270.ttf",
+      "size": 285792
+    },
+    {
+      "name": "QCF4_tajweed_271.ttf",
+      "size": 262104
+    },
+    {
+      "name": "QCF4_tajweed_272.ttf",
+      "size": 288472
+    },
+    {
+      "name": "QCF4_tajweed_273.ttf",
+      "size": 284412
+    },
+    {
+      "name": "QCF4_tajweed_274.ttf",
+      "size": 297224
+    },
+    {
+      "name": "QCF4_tajweed_275.ttf",
+      "size": 250288
+    },
+    {
+      "name": "QCF4_tajweed_276.ttf",
+      "size": 242712
+    },
+    {
+      "name": "QCF4_tajweed_277.ttf",
+      "size": 243364
+    },
+    {
+      "name": "QCF4_tajweed_278.ttf",
+      "size": 259924
+    },
+    {
+      "name": "QCF4_tajweed_279.ttf",
+      "size": 232028
+    },
+    {
+      "name": "QCF4_tajweed_280.ttf",
+      "size": 252328
+    },
+    {
+      "name": "QCF4_tajweed_281.ttf",
+      "size": 267932
+    },
+    {
+      "name": "QCF4_tajweed_282.ttf",
+      "size": 220204
+    },
+    {
+      "name": "QCF4_tajweed_283.ttf",
+      "size": 284604
+    },
+    {
+      "name": "QCF4_tajweed_284.ttf",
+      "size": 268332
+    },
+    {
+      "name": "QCF4_tajweed_285.ttf",
+      "size": 296308
+    },
+    {
+      "name": "QCF4_tajweed_286.ttf",
+      "size": 296452
+    },
+    {
+      "name": "QCF4_tajweed_287.ttf",
+      "size": 283036
+    },
+    {
+      "name": "QCF4_tajweed_288.ttf",
+      "size": 268892
+    },
+    {
+      "name": "QCF4_tajweed_289.ttf",
+      "size": 270456
+    },
+    {
+      "name": "QCF4_tajweed_290.ttf",
+      "size": 274068
+    },
+    {
+      "name": "QCF4_tajweed_291.ttf",
+      "size": 274488
+    },
+    {
+      "name": "QCF4_tajweed_292.ttf",
+      "size": 285824
+    },
+    {
+      "name": "QCF4_tajweed_293.ttf",
+      "size": 276556
+    },
+    {
+      "name": "QCF4_tajweed_294.ttf",
+      "size": 272424
+    },
+    {
+      "name": "QCF4_tajweed_295.ttf",
+      "size": 253648
+    },
+    {
+      "name": "QCF4_tajweed_296.ttf",
+      "size": 257812
+    },
+    {
+      "name": "QCF4_tajweed_297.ttf",
+      "size": 281944
+    },
+    {
+      "name": "QCF4_tajweed_298.ttf",
+      "size": 307332
+    },
+    {
+      "name": "QCF4_tajweed_299.ttf",
+      "size": 284504
+    },
+    {
+      "name": "QCF4_tajweed_300.ttf",
+      "size": 273308
+    },
+    {
+      "name": "QCF4_tajweed_301.ttf",
+      "size": 273952
+    },
+    {
+      "name": "QCF4_tajweed_302.ttf",
+      "size": 260740
+    },
+    {
+      "name": "QCF4_tajweed_303.ttf",
+      "size": 289616
+    },
+    {
+      "name": "QCF4_tajweed_304.ttf",
+      "size": 309712
+    },
+    {
+      "name": "QCF4_tajweed_305.ttf",
+      "size": 221256
+    },
+    {
+      "name": "QCF4_tajweed_306.ttf",
+      "size": 268928
+    },
+    {
+      "name": "QCF4_tajweed_307.ttf",
+      "size": 285672
+    },
+    {
+      "name": "QCF4_tajweed_308.ttf",
+      "size": 285436
+    },
+    {
+      "name": "QCF4_tajweed_309.ttf",
+      "size": 288276
+    },
+    {
+      "name": "QCF4_tajweed_310.ttf",
+      "size": 279892
+    },
+    {
+      "name": "QCF4_tajweed_311.ttf",
+      "size": 279348
+    },
+    {
+      "name": "QCF4_tajweed_312.ttf",
+      "size": 244688
+    },
+    {
+      "name": "QCF4_tajweed_313.ttf",
+      "size": 291416
+    },
+    {
+      "name": "QCF4_tajweed_314.ttf",
+      "size": 310832
+    },
+    {
+      "name": "QCF4_tajweed_315.ttf",
+      "size": 278788
+    },
+    {
+      "name": "QCF4_tajweed_316.ttf",
+      "size": 302260
+    },
+    {
+      "name": "QCF4_tajweed_317.ttf",
+      "size": 269592
+    },
+    {
+      "name": "QCF4_tajweed_318.ttf",
+      "size": 271544
+    },
+    {
+      "name": "QCF4_tajweed_319.ttf",
+      "size": 271820
+    },
+    {
+      "name": "QCF4_tajweed_320.ttf",
+      "size": 268516
+    },
+    {
+      "name": "QCF4_tajweed_321.ttf",
+      "size": 293596
+    },
+    {
+      "name": "QCF4_tajweed_322.ttf",
+      "size": 235564
+    },
+    {
+      "name": "QCF4_tajweed_323.ttf",
+      "size": 287160
+    },
+    {
+      "name": "QCF4_tajweed_324.ttf",
+      "size": 275368
+    },
+    {
+      "name": "QCF4_tajweed_325.ttf",
+      "size": 241952
+    },
+    {
+      "name": "QCF4_tajweed_326.ttf",
+      "size": 287176
+    },
+    {
+      "name": "QCF4_tajweed_327.ttf",
+      "size": 271588
+    },
+    {
+      "name": "QCF4_tajweed_328.ttf",
+      "size": 261188
+    },
+    {
+      "name": "QCF4_tajweed_329.ttf",
+      "size": 243992
+    },
+    {
+      "name": "QCF4_tajweed_330.ttf",
+      "size": 233788
+    },
+    {
+      "name": "QCF4_tajweed_331.ttf",
+      "size": 240872
+    },
+    {
+      "name": "QCF4_tajweed_332.ttf",
+      "size": 232264
+    },
+    {
+      "name": "QCF4_tajweed_333.ttf",
+      "size": 289140
+    },
+    {
+      "name": "QCF4_tajweed_334.ttf",
+      "size": 270288
+    },
+    {
+      "name": "QCF4_tajweed_335.ttf",
+      "size": 247100
+    },
+    {
+      "name": "QCF4_tajweed_336.ttf",
+      "size": 280920
+    },
+    {
+      "name": "QCF4_tajweed_337.ttf",
+      "size": 269632
+    },
+    {
+      "name": "QCF4_tajweed_338.ttf",
+      "size": 277792
+    },
+    {
+      "name": "QCF4_tajweed_339.ttf",
+      "size": 249380
+    },
+    {
+      "name": "QCF4_tajweed_340.ttf",
+      "size": 248648
+    },
+    {
+      "name": "QCF4_tajweed_341.ttf",
+      "size": 244588
+    },
+    {
+      "name": "QCF4_tajweed_342.ttf",
+      "size": 271640
+    },
+    {
+      "name": "QCF4_tajweed_343.ttf",
+      "size": 285708
+    },
+    {
+      "name": "QCF4_tajweed_344.ttf",
+      "size": 307392
+    },
+    {
+      "name": "QCF4_tajweed_345.ttf",
+      "size": 307580
+    },
+    {
+      "name": "QCF4_tajweed_346.ttf",
+      "size": 295544
+    },
+    {
+      "name": "QCF4_tajweed_347.ttf",
+      "size": 280300
+    },
+    {
+      "name": "QCF4_tajweed_348.ttf",
+      "size": 274796
+    },
+    {
+      "name": "QCF4_tajweed_349.ttf",
+      "size": 273152
+    },
+    {
+      "name": "QCF4_tajweed_350.ttf",
+      "size": 299344
+    },
+    {
+      "name": "QCF4_tajweed_351.ttf",
+      "size": 290804
+    },
+    {
+      "name": "QCF4_tajweed_352.ttf",
+      "size": 290644
+    },
+    {
+      "name": "QCF4_tajweed_353.ttf",
+      "size": 250320
+    },
+    {
+      "name": "QCF4_tajweed_354.ttf",
+      "size": 291168
+    },
+    {
+      "name": "QCF4_tajweed_355.ttf",
+      "size": 294948
+    },
+    {
+      "name": "QCF4_tajweed_356.ttf",
+      "size": 308716
+    },
+    {
+      "name": "QCF4_tajweed_357.ttf",
+      "size": 272528
+    },
+    {
+      "name": "QCF4_tajweed_358.ttf",
+      "size": 223612
+    },
+    {
+      "name": "QCF4_tajweed_359.ttf",
+      "size": 227472
+    },
+    {
+      "name": "QCF4_tajweed_360.ttf",
+      "size": 252708
+    },
+    {
+      "name": "QCF4_tajweed_361.ttf",
+      "size": 249012
+    },
+    {
+      "name": "QCF4_tajweed_362.ttf",
+      "size": 277308
+    },
+    {
+      "name": "QCF4_tajweed_363.ttf",
+      "size": 254024
+    },
+    {
+      "name": "QCF4_tajweed_364.ttf",
+      "size": 263988
+    },
+    {
+      "name": "QCF4_tajweed_365.ttf",
+      "size": 258324
+    },
+    {
+      "name": "QCF4_tajweed_366.ttf",
+      "size": 235552
+    },
+    {
+      "name": "QCF4_tajweed_367.ttf",
+      "size": 286908
+    },
+    {
+      "name": "QCF4_tajweed_368.ttf",
+      "size": 307420
+    },
+    {
+      "name": "QCF4_tajweed_369.ttf",
+      "size": 323116
+    },
+    {
+      "name": "QCF4_tajweed_370.ttf",
+      "size": 316604
+    },
+    {
+      "name": "QCF4_tajweed_371.ttf",
+      "size": 334460
+    },
+    {
+      "name": "QCF4_tajweed_372.ttf",
+      "size": 329348
+    },
+    {
+      "name": "QCF4_tajweed_373.ttf",
+      "size": 318484
+    },
+    {
+      "name": "QCF4_tajweed_374.ttf",
+      "size": 331760
+    },
+    {
+      "name": "QCF4_tajweed_375.ttf",
+      "size": 315652
+    },
+    {
+      "name": "QCF4_tajweed_376.ttf",
+      "size": 287088
+    },
+    {
+      "name": "QCF4_tajweed_377.ttf",
+      "size": 285972
+    },
+    {
+      "name": "QCF4_tajweed_378.ttf",
+      "size": 273880
+    },
+    {
+      "name": "QCF4_tajweed_379.ttf",
+      "size": 294084
+    },
+    {
+      "name": "QCF4_tajweed_380.ttf",
+      "size": 307360
+    },
+    {
+      "name": "QCF4_tajweed_381.ttf",
+      "size": 260724
+    },
+    {
+      "name": "QCF4_tajweed_382.ttf",
+      "size": 264620
+    },
+    {
+      "name": "QCF4_tajweed_383.ttf",
+      "size": 304464
+    },
+    {
+      "name": "QCF4_tajweed_384.ttf",
+      "size": 299204
+    },
+    {
+      "name": "QCF4_tajweed_385.ttf",
+      "size": 242648
+    },
+    {
+      "name": "QCF4_tajweed_386.ttf",
+      "size": 242212
+    },
+    {
+      "name": "QCF4_tajweed_387.ttf",
+      "size": 298436
+    },
+    {
+      "name": "QCF4_tajweed_388.ttf",
+      "size": 262408
+    },
+    {
+      "name": "QCF4_tajweed_389.ttf",
+      "size": 260524
+    },
+    {
+      "name": "QCF4_tajweed_390.ttf",
+      "size": 257940
+    },
+    {
+      "name": "QCF4_tajweed_391.ttf",
+      "size": 258312
+    },
+    {
+      "name": "QCF4_tajweed_392.ttf",
+      "size": 271632
+    },
+    {
+      "name": "QCF4_tajweed_393.ttf",
+      "size": 290440
+    },
+    {
+      "name": "QCF4_tajweed_394.ttf",
+      "size": 268908
+    },
+    {
+      "name": "QCF4_tajweed_395.ttf",
+      "size": 268864
+    },
+    {
+      "name": "QCF4_tajweed_396.ttf",
+      "size": 250564
+    },
+    {
+      "name": "QCF4_tajweed_397.ttf",
+      "size": 269540
+    },
+    {
+      "name": "QCF4_tajweed_398.ttf",
+      "size": 277200
+    },
+    {
+      "name": "QCF4_tajweed_399.ttf",
+      "size": 249064
+    },
+    {
+      "name": "QCF4_tajweed_400.ttf",
+      "size": 248996
+    },
+    {
+      "name": "QCF4_tajweed_401.ttf",
+      "size": 251408
+    },
+    {
+      "name": "QCF4_tajweed_402.ttf",
+      "size": 262808
+    },
+    {
+      "name": "QCF4_tajweed_403.ttf",
+      "size": 296316
+    },
+    {
+      "name": "QCF4_tajweed_404.ttf",
+      "size": 234892
+    },
+    {
+      "name": "QCF4_tajweed_405.ttf",
+      "size": 284652
+    },
+    {
+      "name": "QCF4_tajweed_406.ttf",
+      "size": 263476
+    },
+    {
+      "name": "QCF4_tajweed_407.ttf",
+      "size": 265852
+    },
+    {
+      "name": "QCF4_tajweed_408.ttf",
+      "size": 284620
+    },
+    {
+      "name": "QCF4_tajweed_409.ttf",
+      "size": 294440
+    },
+    {
+      "name": "QCF4_tajweed_410.ttf",
+      "size": 281400
+    },
+    {
+      "name": "QCF4_tajweed_411.ttf",
+      "size": 239856
+    },
+    {
+      "name": "QCF4_tajweed_412.ttf",
+      "size": 274680
+    },
+    {
+      "name": "QCF4_tajweed_413.ttf",
+      "size": 279844
+    },
+    {
+      "name": "QCF4_tajweed_414.ttf",
+      "size": 255848
+    },
+    {
+      "name": "QCF4_tajweed_415.ttf",
+      "size": 259948
+    },
+    {
+      "name": "QCF4_tajweed_416.ttf",
+      "size": 261844
+    },
+    {
+      "name": "QCF4_tajweed_417.ttf",
+      "size": 246064
+    },
+    {
+      "name": "QCF4_tajweed_418.ttf",
+      "size": 245860
+    },
+    {
+      "name": "QCF4_tajweed_419.ttf",
+      "size": 270272
+    },
+    {
+      "name": "QCF4_tajweed_420.ttf",
+      "size": 267852
+    },
+    {
+      "name": "QCF4_tajweed_421.ttf",
+      "size": 274060
+    },
+    {
+      "name": "QCF4_tajweed_422.ttf",
+      "size": 259620
+    },
+    {
+      "name": "QCF4_tajweed_423.ttf",
+      "size": 276092
+    },
+    {
+      "name": "QCF4_tajweed_424.ttf",
+      "size": 258072
+    },
+    {
+      "name": "QCF4_tajweed_425.ttf",
+      "size": 260624
+    },
+    {
+      "name": "QCF4_tajweed_426.ttf",
+      "size": 289112
+    },
+    {
+      "name": "QCF4_tajweed_427.ttf",
+      "size": 282936
+    },
+    {
+      "name": "QCF4_tajweed_428.ttf",
+      "size": 226168
+    },
+    {
+      "name": "QCF4_tajweed_429.ttf",
+      "size": 264152
+    },
+    {
+      "name": "QCF4_tajweed_430.ttf",
+      "size": 260656
+    },
+    {
+      "name": "QCF4_tajweed_431.ttf",
+      "size": 267988
+    },
+    {
+      "name": "QCF4_tajweed_432.ttf",
+      "size": 285276
+    },
+    {
+      "name": "QCF4_tajweed_433.ttf",
+      "size": 283316
+    },
+    {
+      "name": "QCF4_tajweed_434.ttf",
+      "size": 246012
+    },
+    {
+      "name": "QCF4_tajweed_435.ttf",
+      "size": 303840
+    },
+    {
+      "name": "QCF4_tajweed_436.ttf",
+      "size": 262100
+    },
+    {
+      "name": "QCF4_tajweed_437.ttf",
+      "size": 289040
+    },
+    {
+      "name": "QCF4_tajweed_438.ttf",
+      "size": 259928
+    },
+    {
+      "name": "QCF4_tajweed_439.ttf",
+      "size": 280476
+    },
+    {
+      "name": "QCF4_tajweed_440.ttf",
+      "size": 238684
+    },
+    {
+      "name": "QCF4_tajweed_441.ttf",
+      "size": 286276
+    },
+    {
+      "name": "QCF4_tajweed_442.ttf",
+      "size": 274312
+    },
+    {
+      "name": "QCF4_tajweed_443.ttf",
+      "size": 291140
+    },
+    {
+      "name": "QCF4_tajweed_444.ttf",
+      "size": 301848
+    },
+    {
+      "name": "QCF4_tajweed_445.ttf",
+      "size": 269348
+    },
+    {
+      "name": "QCF4_tajweed_446.ttf",
+      "size": 337080
+    },
+    {
+      "name": "QCF4_tajweed_447.ttf",
+      "size": 359164
+    },
+    {
+      "name": "QCF4_tajweed_448.ttf",
+      "size": 332516
+    },
+    {
+      "name": "QCF4_tajweed_449.ttf",
+      "size": 339320
+    },
+    {
+      "name": "QCF4_tajweed_450.ttf",
+      "size": 323512
+    },
+    {
+      "name": "QCF4_tajweed_451.ttf",
+      "size": 336912
+    },
+    {
+      "name": "QCF4_tajweed_452.ttf",
+      "size": 337216
+    },
+    {
+      "name": "QCF4_tajweed_453.ttf",
+      "size": 299492
+    },
+    {
+      "name": "QCF4_tajweed_454.ttf",
+      "size": 311976
+    },
+    {
+      "name": "QCF4_tajweed_455.ttf",
+      "size": 335376
+    },
+    {
+      "name": "QCF4_tajweed_456.ttf",
+      "size": 336880
+    },
+    {
+      "name": "QCF4_tajweed_457.ttf",
+      "size": 341116
+    },
+    {
+      "name": "QCF4_tajweed_458.ttf",
+      "size": 255816
+    },
+    {
+      "name": "QCF4_tajweed_459.ttf",
+      "size": 290752
+    },
+    {
+      "name": "QCF4_tajweed_460.ttf",
+      "size": 322300
+    },
+    {
+      "name": "QCF4_tajweed_461.ttf",
+      "size": 295940
+    },
+    {
+      "name": "QCF4_tajweed_462.ttf",
+      "size": 257180
+    },
+    {
+      "name": "QCF4_tajweed_463.ttf",
+      "size": 260176
+    },
+    {
+      "name": "QCF4_tajweed_464.ttf",
+      "size": 284528
+    },
+    {
+      "name": "QCF4_tajweed_465.ttf",
+      "size": 277432
+    },
+    {
+      "name": "QCF4_tajweed_466.ttf",
+      "size": 266688
+    },
+    {
+      "name": "QCF4_tajweed_467.ttf",
+      "size": 238196
+    },
+    {
+      "name": "QCF4_tajweed_468.ttf",
+      "size": 277232
+    },
+    {
+      "name": "QCF4_tajweed_469.ttf",
+      "size": 270100
+    },
+    {
+      "name": "QCF4_tajweed_470.ttf",
+      "size": 264812
+    },
+    {
+      "name": "QCF4_tajweed_471.ttf",
+      "size": 256040
+    },
+    {
+      "name": "QCF4_tajweed_472.ttf",
+      "size": 264372
+    },
+    {
+      "name": "QCF4_tajweed_473.ttf",
+      "size": 259000
+    },
+    {
+      "name": "QCF4_tajweed_474.ttf",
+      "size": 255300
+    },
+    {
+      "name": "QCF4_tajweed_475.ttf",
+      "size": 290144
+    },
+    {
+      "name": "QCF4_tajweed_476.ttf",
+      "size": 259656
+    },
+    {
+      "name": "QCF4_tajweed_477.ttf",
+      "size": 268924
+    },
+    {
+      "name": "QCF4_tajweed_478.ttf",
+      "size": 296672
+    },
+    {
+      "name": "QCF4_tajweed_479.ttf",
+      "size": 298432
+    },
+    {
+      "name": "QCF4_tajweed_480.ttf",
+      "size": 270944
+    },
+    {
+      "name": "QCF4_tajweed_481.ttf",
+      "size": 287608
+    },
+    {
+      "name": "QCF4_tajweed_482.ttf",
+      "size": 272220
+    },
+    {
+      "name": "QCF4_tajweed_483.ttf",
+      "size": 264528
+    },
+    {
+      "name": "QCF4_tajweed_484.ttf",
+      "size": 280380
+    },
+    {
+      "name": "QCF4_tajweed_485.ttf",
+      "size": 258784
+    },
+    {
+      "name": "QCF4_tajweed_486.ttf",
+      "size": 296628
+    },
+    {
+      "name": "QCF4_tajweed_487.ttf",
+      "size": 327560
+    },
+    {
+      "name": "QCF4_tajweed_488.ttf",
+      "size": 274916
+    },
+    {
+      "name": "QCF4_tajweed_489.ttf",
+      "size": 242496
+    },
+    {
+      "name": "QCF4_tajweed_490.ttf",
+      "size": 297580
+    },
+    {
+      "name": "QCF4_tajweed_491.ttf",
+      "size": 307492
+    },
+    {
+      "name": "QCF4_tajweed_492.ttf",
+      "size": 299168
+    },
+    {
+      "name": "QCF4_tajweed_493.ttf",
+      "size": 276188
+    },
+    {
+      "name": "QCF4_tajweed_494.ttf",
+      "size": 296552
+    },
+    {
+      "name": "QCF4_tajweed_495.ttf",
+      "size": 314436
+    },
+    {
+      "name": "QCF4_tajweed_496.ttf",
+      "size": 284932
+    },
+    {
+      "name": "QCF4_tajweed_497.ttf",
+      "size": 332428
+    },
+    {
+      "name": "QCF4_tajweed_498.ttf",
+      "size": 279684
+    },
+    {
+      "name": "QCF4_tajweed_499.ttf",
+      "size": 304416
+    },
+    {
+      "name": "QCF4_tajweed_500.ttf",
+      "size": 287748
+    },
+    {
+      "name": "QCF4_tajweed_501.ttf",
+      "size": 325116
+    },
+    {
+      "name": "QCF4_tajweed_502.ttf",
+      "size": 269360
+    },
+    {
+      "name": "QCF4_tajweed_503.ttf",
+      "size": 283112
+    },
+    {
+      "name": "QCF4_tajweed_504.ttf",
+      "size": 292076
+    },
+    {
+      "name": "QCF4_tajweed_505.ttf",
+      "size": 272056
+    },
+    {
+      "name": "QCF4_tajweed_506.ttf",
+      "size": 254516
+    },
+    {
+      "name": "QCF4_tajweed_507.ttf",
+      "size": 308292
+    },
+    {
+      "name": "QCF4_tajweed_508.ttf",
+      "size": 316700
+    },
+    {
+      "name": "QCF4_tajweed_509.ttf",
+      "size": 267528
+    },
+    {
+      "name": "QCF4_tajweed_510.ttf",
+      "size": 299016
+    },
+    {
+      "name": "QCF4_tajweed_511.ttf",
+      "size": 238472
+    },
+    {
+      "name": "QCF4_tajweed_512.ttf",
+      "size": 254536
+    },
+    {
+      "name": "QCF4_tajweed_513.ttf",
+      "size": 269280
+    },
+    {
+      "name": "QCF4_tajweed_514.ttf",
+      "size": 248256
+    },
+    {
+      "name": "QCF4_tajweed_515.ttf",
+      "size": 257576
+    },
+    {
+      "name": "QCF4_tajweed_516.ttf",
+      "size": 307668
+    },
+    {
+      "name": "QCF4_tajweed_517.ttf",
+      "size": 296624
+    },
+    {
+      "name": "QCF4_tajweed_518.ttf",
+      "size": 274096
+    },
+    {
+      "name": "QCF4_tajweed_519.ttf",
+      "size": 328600
+    },
+    {
+      "name": "QCF4_tajweed_520.ttf",
+      "size": 254284
+    },
+    {
+      "name": "QCF4_tajweed_521.ttf",
+      "size": 343292
+    },
+    {
+      "name": "QCF4_tajweed_522.ttf",
+      "size": 318928
+    },
+    {
+      "name": "QCF4_tajweed_523.ttf",
+      "size": 287212
+    },
+    {
+      "name": "QCF4_tajweed_524.ttf",
+      "size": 320232
+    },
+    {
+      "name": "QCF4_tajweed_525.ttf",
+      "size": 311348
+    },
+    {
+      "name": "QCF4_tajweed_526.ttf",
+      "size": 325996
+    },
+    {
+      "name": "QCF4_tajweed_527.ttf",
+      "size": 324960
+    },
+    {
+      "name": "QCF4_tajweed_528.ttf",
+      "size": 305028
+    },
+    {
+      "name": "QCF4_tajweed_529.ttf",
+      "size": 331860
+    },
+    {
+      "name": "QCF4_tajweed_530.ttf",
+      "size": 342152
+    },
+    {
+      "name": "QCF4_tajweed_531.ttf",
+      "size": 290168
+    },
+    {
+      "name": "QCF4_tajweed_532.ttf",
+      "size": 338732
+    },
+    {
+      "name": "QCF4_tajweed_533.ttf",
+      "size": 337748
+    },
+    {
+      "name": "QCF4_tajweed_534.ttf",
+      "size": 283148
+    },
+    {
+      "name": "QCF4_tajweed_535.ttf",
+      "size": 380268
+    },
+    {
+      "name": "QCF4_tajweed_536.ttf",
+      "size": 347528
+    },
+    {
+      "name": "QCF4_tajweed_537.ttf",
+      "size": 305160
+    },
+    {
+      "name": "QCF4_tajweed_538.ttf",
+      "size": 304712
+    },
+    {
+      "name": "QCF4_tajweed_539.ttf",
+      "size": 311304
+    },
+    {
+      "name": "QCF4_tajweed_540.ttf",
+      "size": 292480
+    },
+    {
+      "name": "QCF4_tajweed_541.ttf",
+      "size": 272408
+    },
+    {
+      "name": "QCF4_tajweed_542.ttf",
+      "size": 259640
+    },
+    {
+      "name": "QCF4_tajweed_543.ttf",
+      "size": 276644
+    },
+    {
+      "name": "QCF4_tajweed_544.ttf",
+      "size": 309808
+    },
+    {
+      "name": "QCF4_tajweed_545.ttf",
+      "size": 230088
+    },
+    {
+      "name": "QCF4_tajweed_546.ttf",
+      "size": 277812
+    },
+    {
+      "name": "QCF4_tajweed_547.ttf",
+      "size": 264408
+    },
+    {
+      "name": "QCF4_tajweed_548.ttf",
+      "size": 267372
+    },
+    {
+      "name": "QCF4_tajweed_549.ttf",
+      "size": 271608
+    },
+    {
+      "name": "QCF4_tajweed_550.ttf",
+      "size": 315680
+    },
+    {
+      "name": "QCF4_tajweed_551.ttf",
+      "size": 235176
+    },
+    {
+      "name": "QCF4_tajweed_552.ttf",
+      "size": 329996
+    },
+    {
+      "name": "QCF4_tajweed_553.ttf",
+      "size": 245404
+    },
+    {
+      "name": "QCF4_tajweed_554.ttf",
+      "size": 260992
+    },
+    {
+      "name": "QCF4_tajweed_555.ttf",
+      "size": 248344
+    },
+    {
+      "name": "QCF4_tajweed_556.ttf",
+      "size": 278380
+    },
+    {
+      "name": "QCF4_tajweed_557.ttf",
+      "size": 258564
+    },
+    {
+      "name": "QCF4_tajweed_558.ttf",
+      "size": 271100
+    },
+    {
+      "name": "QCF4_tajweed_559.ttf",
+      "size": 303644
+    },
+    {
+      "name": "QCF4_tajweed_560.ttf",
+      "size": 263688
+    },
+    {
+      "name": "QCF4_tajweed_561.ttf",
+      "size": 244448
+    },
+    {
+      "name": "QCF4_tajweed_562.ttf",
+      "size": 269980
+    },
+    {
+      "name": "QCF4_tajweed_563.ttf",
+      "size": 308600
+    },
+    {
+      "name": "QCF4_tajweed_564.ttf",
+      "size": 275588
+    },
+    {
+      "name": "QCF4_tajweed_565.ttf",
+      "size": 361488
+    },
+    {
+      "name": "QCF4_tajweed_566.ttf",
+      "size": 290584
+    },
+    {
+      "name": "QCF4_tajweed_567.ttf",
+      "size": 363328
+    },
+    {
+      "name": "QCF4_tajweed_568.ttf",
+      "size": 293752
+    },
+    {
+      "name": "QCF4_tajweed_569.ttf",
+      "size": 370436
+    },
+    {
+      "name": "QCF4_tajweed_570.ttf",
+      "size": 272268
+    },
+    {
+      "name": "QCF4_tajweed_571.ttf",
+      "size": 308012
+    },
+    {
+      "name": "QCF4_tajweed_572.ttf",
+      "size": 264716
+    },
+    {
+      "name": "QCF4_tajweed_573.ttf",
+      "size": 283468
+    },
+    {
+      "name": "QCF4_tajweed_574.ttf",
+      "size": 279340
+    },
+    {
+      "name": "QCF4_tajweed_575.ttf",
+      "size": 308112
+    },
+    {
+      "name": "QCF4_tajweed_576.ttf",
+      "size": 358608
+    },
+    {
+      "name": "QCF4_tajweed_577.ttf",
+      "size": 316756
+    },
+    {
+      "name": "QCF4_tajweed_578.ttf",
+      "size": 310624
+    },
+    {
+      "name": "QCF4_tajweed_579.ttf",
+      "size": 338440
+    },
+    {
+      "name": "QCF4_tajweed_580.ttf",
+      "size": 288348
+    },
+    {
+      "name": "QCF4_tajweed_581.ttf",
+      "size": 364952
+    },
+    {
+      "name": "QCF4_tajweed_582.ttf",
+      "size": 281284
+    },
+    {
+      "name": "QCF4_tajweed_583.ttf",
+      "size": 313684
+    },
+    {
+      "name": "QCF4_tajweed_584.ttf",
+      "size": 329132
+    },
+    {
+      "name": "QCF4_tajweed_585.ttf",
+      "size": 371284
+    },
+    {
+      "name": "QCF4_tajweed_586.ttf",
+      "size": 310532
+    },
+    {
+      "name": "QCF4_tajweed_587.ttf",
+      "size": 251852
+    },
+    {
+      "name": "QCF4_tajweed_588.ttf",
+      "size": 353448
+    },
+    {
+      "name": "QCF4_tajweed_589.ttf",
+      "size": 292312
+    },
+    {
+      "name": "QCF4_tajweed_590.ttf",
+      "size": 300968
+    },
+    {
+      "name": "QCF4_tajweed_591.ttf",
+      "size": 267344
+    },
+    {
+      "name": "QCF4_tajweed_592.ttf",
+      "size": 297372
+    },
+    {
+      "name": "QCF4_tajweed_593.ttf",
+      "size": 282192
+    },
+    {
+      "name": "QCF4_tajweed_594.ttf",
+      "size": 291432
+    },
+    {
+      "name": "QCF4_tajweed_595.ttf",
+      "size": 261604
+    },
+    {
+      "name": "QCF4_tajweed_596.ttf",
+      "size": 240432
+    },
+    {
+      "name": "QCF4_tajweed_597.ttf",
+      "size": 263564
+    },
+    {
+      "name": "QCF4_tajweed_598.ttf",
+      "size": 245024
+    },
+    {
+      "name": "QCF4_tajweed_599.ttf",
+      "size": 235464
+    },
+    {
+      "name": "QCF4_tajweed_600.ttf",
+      "size": 246896
+    },
+    {
+      "name": "QCF4_tajweed_601.ttf",
+      "size": 186252
+    },
+    {
+      "name": "QCF4_tajweed_602.ttf",
+      "size": 153360
+    },
+    {
+      "name": "QCF4_tajweed_603.ttf",
+      "size": 153780
+    },
+    {
+      "name": "QCF4_tajweed_604.ttf",
+      "size": 135108
+    }
+  ],
+  "audio": [
+    {
+      "name": "azan1.mp3",
+      "size": 670770
+    },
+    {
+      "name": "azan2.mp3",
+      "size": 558644
+    },
+    {
+      "name": "azan3.mp3",
+      "size": 981452
+    },
+    {
+      "name": "azan4.mp3",
+      "size": 1034220
+    },
+    {
+      "name": "azan5.mp3",
+      "size": 644473
+    },
+    {
+      "name": "azan6.mp3",
+      "size": 592620
+    },
+    {
+      "name": "azan9.mp3",
+      "size": 681548
+    }
+  ]
+}
