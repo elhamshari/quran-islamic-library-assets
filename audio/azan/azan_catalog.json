@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "totalCount": 149,
+  "version": 2,
+  "totalCount": 151,
   "azans": [
     {
       "id": "001_azan_001",
@@ -18,6 +18,36 @@
       "fileIos": "ios/001_azan_001.mp3",
       "fileCaf": "ios_caf/001_azan_001.caf",
       "originalFile": "001.mp3"
+    },
+    {
+      "id": "002_azan_002",
+      "nameAr": "مكة المكرمة",
+      "nameEn": "Makkah",
+      "muezzinAr": "",
+      "muezzinEn": "",
+      "locationAr": "مكة المكرمة",
+      "locationEn": "Makkah",
+      "durationSec": 186,
+      "sizeAndroid": 558644,
+      "sizeIos": 234627,
+      "fileAndroid": "android/002_azan_002.mp3",
+      "fileIos": "ios/002_azan_002.mp3",
+      "originalFile": "002.mp3"
+    },
+    {
+      "id": "003_azan_003",
+      "nameAr": "المدينة المنورة",
+      "nameEn": "Madinah",
+      "muezzinAr": "",
+      "muezzinEn": "",
+      "locationAr": "المدينة المنورة",
+      "locationEn": "Madinah",
+      "durationSec": 196,
+      "sizeAndroid": 981452,
+      "sizeIos": 465673,
+      "fileAndroid": "android/003_azan_003.mp3",
+      "fileIos": "ios/003_azan_003.mp3",
+      "originalFile": "003.mp3"
     },
     {
       "id": "004_دار_السلام",
